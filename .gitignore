@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# build output
+.next/
+out/
+
+# env files
+.env
+.env.local
+.env.*.local
+
+# data (local file-based storage, not committed)
+data/
+
+# misc
+.DS_Store
+*.pem
+tsconfig.tsbuildinfo
