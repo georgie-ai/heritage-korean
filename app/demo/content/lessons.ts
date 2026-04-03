@@ -1,0 +1,166 @@
+// PLACEHOLDER — Replace with final content from Founder before 2026-04-05
+import { Lesson } from './types';
+
+export const LESSONS: Record<string, Lesson> = {
+  foundations: {
+    id: 'foundations',
+    moduleId: 1,
+    titleKo: '기초: 가족과 일상 단어',
+    titleEn: 'Foundations: Family & Everyday Words',
+    descriptionKo: '집에서 매일 듣는 단어들을 이제 읽어봐요.',
+    descriptionEn: 'The words you hear at home every day — now let\'s read them.',
+    blocks: [
+      {
+        type: 'intro',
+        ko: '집에서 매일 듣는 말들이 있죠? 오늘은 그 단어들을 직접 읽고 써볼 거예요.',
+        en: 'There are words you hear at home every single day. Today, we\'re going to read and write them.',
+      },
+      {
+        type: 'heritage_note',
+        ko: '이 단어들은 이미 매일 쓰고 있어요. 오늘은 어떻게 쓰는지 배워봐요.',
+        en: 'You already say these words every day at home. Today we write them.',
+      },
+      {
+        type: 'vocab_card',
+        word: '가족',
+        romanization: 'ga-jok',
+        meaning_ko: '가족',
+        meaning_en: 'family',
+      },
+      {
+        type: 'vocab_card',
+        word: '밥',
+        romanization: 'bap',
+        meaning_ko: '밥, 식사',
+        meaning_en: 'rice / meal',
+      },
+      {
+        type: 'vocab_card',
+        word: '집',
+        romanization: 'jip',
+        meaning_ko: '집, 가정',
+        meaning_en: 'home / house',
+      },
+      {
+        type: 'multiple_choice',
+        question_ko: '\'가족\'의 뜻은 무엇인가요?',
+        question_en: 'What does \'가족\' mean?',
+        options: [
+          { ko: '가족', en: 'family' },
+          { ko: '음식', en: 'food' },
+          { ko: '친구', en: 'friend' },
+          { ko: '학교', en: 'school' },
+        ],
+        correct: 0,
+      },
+      {
+        type: 'multiple_choice',
+        question_ko: '\'집\'의 뜻은 무엇인가요?',
+        question_en: 'What does \'집\' mean?',
+        options: [
+          { ko: '학교', en: 'school' },
+          { ko: '밥', en: 'rice' },
+          { ko: '집', en: 'home' },
+          { ko: '물', en: 'water' },
+        ],
+        correct: 2,
+      },
+      {
+        type: 'fill_in',
+        prompt_ko: '\'family\'를 한국어로 쓰면?',
+        prompt_en: 'Type the Korean word for \'family\'',
+        answer: '가족',
+        hint_ko: '가-족',
+        hint_en: 'ga-jok',
+      },
+      {
+        type: 'outro',
+        ko: '잘했어요! 이제 배치 테스트를 해보거나 대기자 명단에 등록해보세요.',
+        en: 'Great work! Take the placement test or join our waitlist to continue.',
+        cta_ko: '배치 테스트 해보기',
+        cta_en: 'Try the placement test',
+      },
+    ],
+  },
+
+  honorifics: {
+    id: 'honorifics',
+    moduleId: 2,
+    titleKo: '존댓말: 어른께 말하는 법',
+    titleEn: 'Honorifics: How to Speak to Elders',
+    descriptionKo: '어른한테 어떻게 말하는지 이미 알고 있어요. 이제 왜 그런지 배워봐요.',
+    descriptionEn: 'You already know how to talk to elders differently. Now let\'s learn why.',
+    blocks: [
+      {
+        type: 'intro',
+        ko: '어른께 말할 때 왠지 말투가 달라지죠? 그건 존댓말을 이미 쓰고 있기 때문이에요.',
+        en: 'Have you noticed you talk differently to elders? That\'s because you\'re already using 존댓말 (honorifics).',
+      },
+      {
+        type: 'heritage_note',
+        ko: '어른한테 말하는 방식이 달라지는 걸 이미 알고 있어요. 오늘은 왜 그런지 배워봐요.',
+        en: 'You already switch how you talk to elders — you just never learned why.',
+      },
+      {
+        type: 'vocab_card',
+        word: '드세요',
+        romanization: 'deu-se-yo',
+        meaning_ko: '드시다 — 어른께 드리는 말 (먹다의 높임말)',
+        meaning_en: 'please eat — formal (honorific of 먹다)',
+      },
+      {
+        type: 'vocab_card',
+        word: '안녕히 계세요',
+        romanization: 'an-nyeong-hi gye-se-yo',
+        meaning_ko: '잘 계세요 — 남는 분께 하는 인사',
+        meaning_en: 'goodbye — to someone who is staying',
+      },
+      {
+        type: 'vocab_card',
+        word: '감사합니다',
+        romanization: 'gam-sa-ham-ni-da',
+        meaning_ko: '공식적인 감사 표현',
+        meaning_en: 'thank you — formal',
+      },
+      {
+        type: 'multiple_choice',
+        question_ko: '할머니께 \'먹어\'라고 하면 어떻게 느껴질까요?',
+        question_en: 'If you say \'먹어\' to your grandmother, how does it sound?',
+        options: [
+          { ko: '예의 없게 들린다', en: 'It sounds rude' },
+          { ko: '괜찮다', en: 'It\'s fine' },
+          { ko: '더 친근하게 들린다', en: 'It sounds friendlier' },
+          { ko: '모르겠다', en: 'I don\'t know' },
+        ],
+        correct: 0,
+      },
+      {
+        type: 'multiple_choice',
+        question_ko: '어른께 음식을 권할 때 쓰는 말은?',
+        question_en: 'Which phrase do you use to offer food to an elder?',
+        options: [
+          { ko: '먹어', en: 'eat (casual)' },
+          { ko: '드세요', en: 'please eat (formal)' },
+          { ko: '먹자', en: 'let\'s eat' },
+          { ko: '먹지마', en: 'don\'t eat' },
+        ],
+        correct: 1,
+      },
+      {
+        type: 'fill_in',
+        prompt_ko: '어른께 작별 인사를 할 때 (남아계신 분께) 뭐라고 하나요?',
+        prompt_en: 'What do you say when leaving an elder who is staying behind?',
+        answer: '안녕히 계세요',
+        hint_ko: '안녕히 계세요',
+        hint_en: 'an-nyeong-hi gye-se-yo',
+      },
+      {
+        type: 'outro',
+        ko: '정말 잘했어요! 대기자 명단에 등록하고 더 많은 수업을 받아보세요.',
+        en: 'Excellent! Join our waitlist to access more lessons when we launch.',
+        cta_ko: '대기자 명단 등록하기',
+        cta_en: 'Join the waitlist',
+      },
+    ],
+  },
+};

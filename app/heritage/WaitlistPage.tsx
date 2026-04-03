@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, useEffect, useCallback } from "react";
 import { DIASPORA_COUNTRIES, OTHER_COUNTRIES } from "@/lib/countries";
 
@@ -236,6 +237,28 @@ export default function WaitlistPage() {
               </p>
             )}
           </section>
+
+          {/* Try a free lesson CTA */}
+          <div className="mb-8">
+            <Link
+              href="/demo"
+              className="flex items-center justify-between w-full rounded-xl border-2 border-amber-700/30 bg-amber-50 hover:bg-amber-100/60 active:bg-amber-100 px-5 py-4 transition-colors group"
+            >
+              <div>
+                <p className="text-sm font-semibold text-amber-900">
+                  {lang === "ko" ? "무료 수업 체험하기" : "Try a free lesson"}
+                </p>
+                <p className="text-xs text-amber-700 mt-0.5">
+                  {lang === "ko"
+                    ? "배치 테스트 포함 · 가입 불필요"
+                    : "Includes placement test · No sign-up needed"}
+                </p>
+              </div>
+              <span className="text-amber-700 text-lg group-hover:translate-x-1 transition-transform" aria-hidden="true">
+                →
+              </span>
+            </Link>
+          </div>
 
           {/* Waitlist form / success state */}
           {submitState === "success" ? (
