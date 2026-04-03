@@ -16,12 +16,12 @@ export const PLACEMENT_QUESTIONS: PlacementQuestion[] = [
     question_ko: '다음 중 \'가족\'의 뜻은?',
     question_en: 'What does \'가족\' mean?',
     options: [
-      { ko: '가족', en: 'family' },
-      { ko: '가족', en: 'family' },
       { ko: '친구', en: 'friends' },
       { ko: '학교', en: 'school' },
+      { ko: '가족', en: 'family' },
+      { ko: '선생님', en: 'teacher' },
     ],
-    correct: 0,
+    correct: 2,
   },
   {
     id: 2,
@@ -42,12 +42,12 @@ export const PLACEMENT_QUESTIONS: PlacementQuestion[] = [
     question_ko: '\'조심해\'는 무슨 말?',
     question_en: 'What does \'조심해\' mean?',
     options: [
-      { ko: '조심해', en: 'Be careful' },
       { ko: '빨리 해', en: 'Hurry' },
+      { ko: '조심해', en: 'Be careful' },
       { ko: '와서 먹어', en: 'Come eat' },
       { ko: '잘 자', en: 'Good night' },
     ],
-    correct: 0,
+    correct: 1,
   },
   {
     id: 4,
@@ -55,12 +55,12 @@ export const PLACEMENT_QUESTIONS: PlacementQuestion[] = [
     question_ko: '집에서 어머니가 자주 하는 말: \'어서 와\' — 무슨 뜻?',
     question_en: 'Mom often says \'어서 와\' — what does it mean?',
     options: [
-      { ko: '어서 와', en: 'Welcome home' },
       { ko: '잘 가', en: 'Goodbye' },
       { ko: '앉아', en: 'Sit down' },
+      { ko: '어서 와', en: 'Welcome home' },
       { ko: '조용히 해', en: 'Be quiet' },
     ],
-    correct: 0,
+    correct: 2,
   },
   {
     id: 5,
@@ -68,12 +68,12 @@ export const PLACEMENT_QUESTIONS: PlacementQuestion[] = [
     question_ko: '다음 중 어른에게 쓰는 말은?',
     question_en: 'Which phrase is used when speaking to an elder?',
     options: [
-      { ko: '드세요', en: 'please eat (formal)' },
       { ko: '먹어', en: 'eat (casual)' },
       { ko: '먹지마', en: 'don\'t eat' },
       { ko: '먹자', en: 'let\'s eat' },
+      { ko: '드세요', en: 'please eat (formal)' },
     ],
-    correct: 0,
+    correct: 3,
   },
   {
     id: 6,
@@ -81,12 +81,12 @@ export const PLACEMENT_QUESTIONS: PlacementQuestion[] = [
     question_ko: '선생님께 인사하는 말은?',
     question_en: 'How do you greet a teacher?',
     options: [
-      { ko: '안녕하세요', en: 'Hello (formal)' },
       { ko: '안녕', en: 'Hi (casual)' },
+      { ko: '안녕하세요', en: 'Hello (formal)' },
       { ko: '잘 있어', en: 'See you' },
       { ko: '야', en: 'Hey' },
     ],
-    correct: 0,
+    correct: 1,
   },
   {
     id: 7,
@@ -94,12 +94,12 @@ export const PLACEMENT_QUESTIONS: PlacementQuestion[] = [
     question_ko: '\'먹다\'의 높임말은?',
     question_en: 'What is the honorific form of \'먹다\' (to eat)?',
     options: [
-      { ko: '드시다', en: 'to eat (honorific)' },
       { ko: '먹는다', en: 'eats (plain)' },
       { ko: '먹어라', en: 'eat! (command)' },
+      { ko: '드시다', en: 'to eat (honorific)' },
       { ko: '먹는데', en: 'is eating (casual)' },
     ],
-    correct: 0,
+    correct: 2,
   },
   {
     id: 8,
@@ -107,12 +107,12 @@ export const PLACEMENT_QUESTIONS: PlacementQuestion[] = [
     question_ko: '다음 중 더 격식 있는 문장은?',
     question_en: 'Which is the more formal expression?',
     options: [
-      { ko: '감사합니다', en: 'thank you (formal)' },
       { ko: '고마워', en: 'thanks (casual)' },
       { ko: '땡큐', en: 'thank you (English loanword)' },
       { ko: 'ㅎㅎ', en: 'haha (text slang)' },
+      { ko: '감사합니다', en: 'thank you (formal)' },
     ],
-    correct: 0,
+    correct: 3,
   },
   {
     id: 9,
@@ -120,12 +120,12 @@ export const PLACEMENT_QUESTIONS: PlacementQuestion[] = [
     question_ko: '\'입니다\'와 \'이다\' 중 공식적인 상황에서 쓰는 것은?',
     question_en: 'Between \'입니다\' and \'이다\', which is used in formal situations?',
     options: [
-      { ko: '입니다', en: '입니다 (formal)' },
       { ko: '이다', en: '이다 (plain)' },
       { ko: '둘 다', en: 'both' },
+      { ko: '입니다', en: '입니다 (formal)' },
       { ko: '모름', en: 'I don\'t know' },
     ],
-    correct: 0,
+    correct: 2,
   },
   {
     id: 10,
@@ -133,12 +133,12 @@ export const PLACEMENT_QUESTIONS: PlacementQuestion[] = [
     question_ko: '이메일 첫 인사로 적합한 것은?',
     question_en: 'Which greeting is appropriate to open a formal email?',
     options: [
-      { ko: '안녕하십니까', en: 'Good day (very formal)' },
       { ko: '안녕', en: 'Hi (casual)' },
+      { ko: '안녕하십니까', en: 'Good day (very formal)' },
       { ko: 'ㅎㅇ', en: 'hey (text slang)' },
       { ko: '야', en: 'Hey (familiar)' },
     ],
-    correct: 0,
+    correct: 1,
   },
 ];
 

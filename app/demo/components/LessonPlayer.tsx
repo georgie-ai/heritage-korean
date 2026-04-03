@@ -212,16 +212,16 @@ function OutroBlock({ block }: { block: Extract<LessonBlock, { type: 'outro' }> 
       </p>
       <div className="flex flex-col gap-3">
         <Link
-          href="/demo/placement"
+          href="/heritage"
           className="block rounded-xl bg-white text-[#1a2b4b] font-semibold py-3 text-sm hover:bg-white/90 transition-colors"
         >
-          {lang === 'ko' ? block.cta_ko : block.cta_en}
+          {lang === 'ko' ? '대기자 명단 등록하기' : 'Join the waitlist'}
         </Link>
         <Link
-          href="/heritage"
+          href="/demo/placement"
           className="block rounded-xl border border-white/40 text-white font-medium py-3 text-sm hover:bg-white/10 transition-colors"
         >
-          {lang === 'ko' ? '대기자 명단 등록하기' : 'Join the waitlist'}
+          {lang === 'ko' ? block.cta_ko : block.cta_en}
         </Link>
       </div>
     </div>
